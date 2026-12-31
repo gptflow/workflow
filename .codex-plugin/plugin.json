@@ -1,0 +1,30 @@
+{
+  "name": "workflow",
+  "version": "1.0.0",
+  "description": "Explore ideas, plan, implement and verify work in Thai or English.",
+  "skills": "./skills/",
+  "interface": {
+    "displayName": "Workflow",
+    "shortDescription": "Plan and verify project work",
+    "longDescription": "Start with Idea or Plan. Approve the plan to begin work, verify the result and hand off your project. Use mem for independent notes. Thai and English manuals included.",
+    "developerName": "Anek Kanokapiwat",
+    "category": "Productivity",
+    "capabilities": [
+      "Brainstorm ideas",
+      "Plan project tasks",
+      "Review results"
+    ],
+    "defaultPrompt": [
+      "Start"
+    ],
+    "logo": "./assets/app-icon.png",
+    "composerIcon": "./assets/workflow-small.svg",
+    "brandColor": "#7C3AED",
+    "websiteURL": "https://github.com/gptflow/workflow",
+    "supportURL": "https://github.com/gptflow/workflow/issues"
+  },
+  "author": {
+    "name": "Anek Kanokapiwat"
+  },
+  "homepage": "https://github.com/gptflow/workflow"
+}
